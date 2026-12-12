@@ -2,6 +2,10 @@
 # `text` may contain simple HTML such as <i>...</i>.
 
 - date: "Dec 2026"
+  text: "One paper accepted by <i>Transactions of the CSAE</i>."
+- date: "Dec 2026"
+  text: "One paper accepted by <i>Animals</i>."
+- date: "Dec 2026"
   text: "Received the General Program of the Natural Science Foundation of Zhejiang Province（浙江省自然科学基金面上项目/Top 14.25%）."
 - date: "Oct 2026"
   text: "Invited to serve as an Associate Editor for <i>Frontiers in Ethology</i>（英文学术期刊副主编）."
